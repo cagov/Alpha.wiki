@@ -6,4 +6,12 @@ Welcome to the Alpha wiki!
 
 
 ## Administrators
+1. Slack
+2. GSuite
+3. GitHub
+
 ## Standard-Users
+1. Slack
+2. GSuite
+3. GitHub
+
