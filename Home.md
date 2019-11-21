@@ -6,7 +6,7 @@ Welcome to the Alpha wiki!
 
 
 ## Administrators
-1. Slack
+1. [Slack](https://duckduckgo.com)
 2. GSuite
 3. GitHub
 
