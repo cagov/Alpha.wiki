@@ -1,4 +1,4 @@
 Welcome to the Alpha wiki!
 
-1. Administrator
-1. User
+1. Administrator 
+1. User (employee)
