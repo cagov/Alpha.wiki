@@ -1,2 +1,2 @@
-Software Policies
-Tools
+1. Software Policies
+1. Tools
